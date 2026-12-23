@@ -19,11 +19,11 @@ IMAGE_SIZE = 224
 BATCH_SIZE = 32
 NUM_WORKERS = 0
 
-if torch.cuda.is_available():
-    DEVICE = "cuda"
-elif torch.backends.mps.is_available():
-    DEVICE = "mps"
-else:
-    DEVICE = "cpu"
+DEVICE = torch.device(
+    "cuda" if torch.cuda.is_available() else "cpu"
+)
 
-print("Wybrane urządzenie:", DEVICE)
+print(f"Wybrane urządzenie: {DEVICE}")
+
+if DEVICE.type == "cuda":
+    print(f"GPU: {torch.cuda.get_device_name(0)}")
