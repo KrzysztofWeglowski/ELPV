@@ -1,0 +1,12 @@
+{
+  "majority_class": {
+    "class": 0,
+    "test_acc": 0.6878,
+    "test_f1_macro": 0.4075
+  },
+  "oracle_probability_leak": {
+    "test_acc": 1.0,
+    "test_f1_macro": 1.0,
+    "note": "kolumna probability w zbiorze wycieka etykiecie; acc=1.0 to gorna granica, nie baseline"
+  }
+}

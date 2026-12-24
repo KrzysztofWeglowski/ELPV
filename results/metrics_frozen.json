@@ -1,0 +1,9 @@
+{
+  "strategy": "frozen",
+  "test_loss": 0.4357854401702203,
+  "test_acc": 0.817258883248731,
+  "test_f1": 0.7789621318373072,
+  "train_time_s": 59.1,
+  "best_val_loss": 0.42430944294493816,
+  "checkpoint": "E:\\Folder-doker\\ELPV\\checkpoints\\resnet18_frozen.pth"
+}

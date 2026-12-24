@@ -1,0 +1,8 @@
+services:
+  elpv-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # wariant modelu: fp32 lub int8
+      MODEL_VARIANT: ${MODEL_VARIANT:-fp32}

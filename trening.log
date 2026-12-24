@@ -1,0 +1,20 @@
+polecenie: python -m src.train --strategy layer4
+[layer4] epoch 1/8 train_loss=0.5835 train_acc=0.7729 val_loss=0.4270 val_acc=0.8147 val_f1=0.7866
+[layer4] epoch 2/8 train_loss=0.4318 train_acc=0.8072 val_loss=0.3748 val_acc=0.8426 val_f1=0.7818
+[layer4] epoch 3/8 train_loss=0.3966 train_acc=0.8148 val_loss=0.3851 val_acc=0.8173 val_f1=0.7801
+[layer4] epoch 4/8 train_loss=0.3713 train_acc=0.8312 val_loss=0.3752 val_acc=0.8198 val_f1=0.7803
+[layer4] epoch 5/8 train_loss=0.3626 train_acc=0.8377 val_loss=0.3907 val_acc=0.8147 val_f1=0.7787
+[layer4] epoch 6/8 train_loss=0.3420 train_acc=0.8491 val_loss=0.4716 val_acc=0.8274 val_f1=0.7552
+[layer4] epoch 7/8 train_loss=0.3657 train_acc=0.8339 val_loss=0.3435 val_acc=0.8198 val_f1=0.7755
+[layer4] epoch 8/8 train_loss=0.3563 train_acc=0.8420 val_loss=0.4030 val_acc=0.8096 val_f1=0.7817
+{
+  "strategy": "layer4",
+  "test_loss": 0.35043458012759987,
+  "test_acc": 0.8426395939086294,
+  "test_f1": 0.8066426038500507,
+  "train_time_s": 60.7,
+  "best_val_loss": 0.3434744312375935,
+  "checkpoint": "E:\\Folder-doker\\ELPV\\checkpoints\\resnet18_layer4.pth"
+}
+
+KONIEC: kod wyjscia 0, czas 68 s

@@ -1,0 +1,9 @@
+data/raw
+data/processed
+checkpoints
+notebooks
+tests
+.git
+.venv
+__pycache__
+results/figures

@@ -1,0 +1,9 @@
+{
+  "strategy": "layer4",
+  "test_loss": 0.35043458012759987,
+  "test_acc": 0.8426395939086294,
+  "test_f1": 0.8066426038500507,
+  "train_time_s": 60.7,
+  "best_val_loss": 0.3434744312375935,
+  "checkpoint": "E:\\Folder-doker\\ELPV\\checkpoints\\resnet18_layer4.pth"
+}

@@ -1,0 +1,16 @@
+{
+  "total": 2624,
+  "class_balance": {
+    "0": 1261,
+    "1": 575
+  },
+  "test_class_balance": {
+    "0": 271,
+    "1": 123
+  },
+  "cell_type": {
+    "poly": 1084,
+    "mono": 752
+  },
+  "dupes": 0
+}

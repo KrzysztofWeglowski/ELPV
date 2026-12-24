@@ -1,2 +1,1 @@
-# Deklaracja wykorzystania narzędzi AI
-
+# Deklaracja użycia narzędzi AI
